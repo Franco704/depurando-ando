@@ -18,6 +18,8 @@ Desde 2026 la cátedra enseña y toma en **Python**, con el diagrama de flujo. P
 
 Todo el código de las resoluciones y de los programas de los laboratorios se ejecuta en las pruebas con `python3` y se compila con `gcc`, con datos de ejemplo.
 
+Sitio en GitHub Pages: [franco704.github.io/programando-ando](https://franco704.github.io/programando-ando/)
+
 ## Gracias
 
 - **Anita Aramayo**, por conseguir todo el material de esta guía: las fichas de clase, las unidades de la cátedra y las fotos de los parciales. Sin ese trabajo no habría teoría, ni parciales resueltos, ni simulacros.

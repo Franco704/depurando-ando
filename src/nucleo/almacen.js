@@ -1,6 +1,6 @@
 // Estado del estudiante (Observer). Persiste en localStorage; si el navegador lo bloquea, sigue en memoria.
 
-const CLAVE = 'programando-ando:v1';
+const CLAVE = 'depurando-ando:v1';
 const INICIAL = { lenguaje: 'python', tema: 'auto', leidos: {}, labs: {}, juegos: {}, respuestas: {} };
 
 export function crearAlmacen(storage = globalThis.localStorage) {

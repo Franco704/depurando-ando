@@ -7,7 +7,7 @@ import { progreso } from '../nucleo/almacen.js';
 const modulosQueUsan = (id) => MODULOS.filter((m) => m.labs.includes(id));
 
 export function vistaLaboratorios(raiz, _p, { almacen }) {
-  document.title = 'Laboratorios · Programando Ando';
+  document.title = 'Laboratorios · Depurando Ando';
   const hechos = almacen.leer().labs;
   raiz.append(h('div', { class: 'pagina' },
     h('header', { class: 'pagina__cabecera' },
@@ -28,7 +28,7 @@ export function vistaLaboratorio(raiz, { id }, { almacen }) {
   cargarLaboratorio(id).then((lab) => {
     if (!vivo) return;
     if (!lab) { raiz.append(h('p', { class: 'vacio' }, 'Ese laboratorio no existe. Elegí uno del catálogo.')); return; }
-    document.title = `${lab.titulo} · Programando Ando`;
+    document.title = `${lab.titulo} · Depurando Ando`;
     progreso.marcarLab(almacen, id);
     marco = marcoLaboratorio(lab);
     const mods = modulosQueUsan(id);

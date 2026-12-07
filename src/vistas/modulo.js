@@ -16,7 +16,7 @@ export function vistaModulo(raiz, { id }, { almacen }) {
   cargarModulo(id).then(async (mod) => {
     if (!vivo) return;
     if (!mod) { raiz.replaceChildren(h('p', { class: 'vacio' }, 'Ese módulo no existe. Elegí uno del índice.')); return; }
-    document.title = `${mod.titulo} · Programando Ando`;
+    document.title = `${mod.titulo} · Depurando Ando`;
     const parcial = PARCIALES[mod.parcial - 1];
     const enExamenes = itemsDeModulo(id);
     const secciones = [

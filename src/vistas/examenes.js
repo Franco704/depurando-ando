@@ -50,7 +50,7 @@ const temas = (e) => {
 };
 
 export function vistaExamenes(raiz, { consulta }) {
-  document.title = 'Parciales resueltos · Programando Ando';
+  document.title = 'Parciales resueltos · Depurando Ando';
   const grupo = (p) => EXAMENES.filter((e) => e.parcial === p);
   raiz.append(h('div', { class: 'pagina' },
     h('header', { class: 'pagina__cabecera' },
@@ -71,7 +71,7 @@ export function vistaExamenes(raiz, { consulta }) {
 export function vistaExamen(raiz, { id, consulta }) {
   const e = examenPorId(id);
   if (!e) { raiz.append(h('p', { class: 'vacio' }, 'No encontré ese parcial. Volvé a la lista de parciales resueltos.')); return; }
-  document.title = `${e.nombre} · Programando Ando`;
+  document.title = `${e.nombre} · Depurando Ando`;
   raiz.append(h('div', { class: 'pagina', dataset: { parcial: e.parcial } },
     h('p', { class: 'modulo__contexto' }, h('a', { href: '#/examenes' }, 'Parciales resueltos')),
     h('h1', { class: 'pagina__titulo' }, e.nombre),

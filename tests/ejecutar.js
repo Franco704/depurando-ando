@@ -5,7 +5,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import assert from 'node:assert/strict';
 
-export const carpeta = () => mkdtempSync(join(tmpdir(), 'programando-ando-'));
+export const carpeta = () => mkdtempSync(join(tmpdir(), 'depurando-ando-'));
 
 export function correrPython(codigo, entradas, dir = carpeta()) {
   writeFileSync(join(dir, 'prog.py'), codigo);

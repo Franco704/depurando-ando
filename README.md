@@ -1,4 +1,4 @@
-# Programando Ando
+# Depurando Ando
 
 Guía de estudio de **Algoritmos y Estructuras de Datos (UTN-FRT, 1.er año, Ingeniería en Sistemas)**, armada con el material de la cátedra: las unidades de comprensión de problemas y diseño de algoritmos, las fichas de clase en Python y las fotos de los parciales tomados desde 2018.
 
@@ -18,7 +18,7 @@ Desde 2026 la cátedra enseña y toma en **Python**, con el diagrama de flujo. P
 
 Todo el código de las resoluciones y de los programas de los laboratorios se ejecuta en las pruebas con `python3` y se compila con `gcc`, con datos de ejemplo.
 
-Sitio en GitHub Pages: [franco704.github.io/programando-ando](https://franco704.github.io/programando-ando/)
+Sitio en GitHub Pages: [franco704.github.io/depurando-ando](https://franco704.github.io/depurando-ando/)
 
 ## Gracias
 
@@ -28,7 +28,7 @@ Sitio en GitHub Pages: [franco704.github.io/programando-ando](https://franco704.
 
 ## Cómo está hecha
 
-HTML, CSS y JavaScript con módulos ES, sin build ni dependencias. Como los navegadores no cargan módulos desde `file://`, para verla en tu compu levantá un servidor estático en la carpeta (por ejemplo `python3 -m http.server`) y abrí `http://localhost:8000`. El progreso se guarda en el navegador (clave `programando-ando:v1`).
+HTML, CSS y JavaScript con módulos ES, sin build ni dependencias. Como los navegadores no cargan módulos desde `file://`, para verla en tu compu levantá un servidor estático en la carpeta (por ejemplo `python3 -m http.server`) y abrí `http://localhost:8000`. El progreso se guarda en el navegador (clave `depurando-ando:v1`).
 
 ```
 src/

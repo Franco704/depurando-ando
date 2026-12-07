@@ -12,7 +12,7 @@ export function vistaSimulacro(raiz, { n }, { almacen }) {
   const falladas = n === 'falladas';
   const parcial = PARCIALES[+n - 1];
   if (!falladas && !parcial) { raiz.append(h('p', { class: 'vacio' }, 'Ese simulacro no existe. Elegí el del primer o el del segundo parcial.')); return; }
-  document.title = 'Simulacro · Programando Ando';
+  document.title = 'Simulacro · Depurando Ando';
   const lista = h('div', { class: 'simulacro__preguntas' });
   const marcador = h('p', { class: 'cuestionario__marcador', 'aria-live': 'polite' });
   raiz.append(h('div', { class: 'pagina', dataset: { parcial: parcial?.n || 1 } },

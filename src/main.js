@@ -10,7 +10,7 @@ import { vistaJuegos, vistaJuego } from './vistas/juegos.js';
 import { vistaExamenes, vistaExamen } from './vistas/examenes.js';
 import { vistaSimulacro } from './vistas/simulacro.js';
 
-const TITULO = 'Programando Ando · Algoritmos y Estructuras de Datos';
+const TITULO = 'Depurando Ando · Algoritmos y Estructuras de Datos';
 const almacen = crearAlmacen();
 const ctx = { almacen };
 

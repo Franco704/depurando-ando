@@ -8,7 +8,7 @@ import { progreso } from '../nucleo/almacen.js';
 const parcial = { 1: 'Primer parcial', 2: 'Segundo parcial', final: 'Toda la materia' };
 
 export function vistaJuegos(raiz, _p, { almacen }) {
-  document.title = 'Juegos · Programando Ando';
+  document.title = 'Juegos · Depurando Ando';
   const mejores = almacen.leer().juegos || {};
   raiz.append(h('div', { class: 'pagina' },
     h('header', { class: 'pagina__cabecera' },
@@ -26,7 +26,7 @@ export function vistaJuego(raiz, { id }, { almacen }) {
   cargarJuego(id).then((juego) => {
     if (!vivo) return;
     if (!juego) { raiz.append(h('p', { class: 'vacio' }, 'Ese juego no existe. Elegí uno de la lista.')); return; }
-    document.title = `${juego.titulo} · Programando Ando`;
+    document.title = `${juego.titulo} · Depurando Ando`;
     const area = h('div', { class: 'juego__area' });
     const empezar = () => {
       limpiar?.();

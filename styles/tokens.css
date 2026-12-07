@@ -1,0 +1,136 @@
+/* La plantilla de diagramación sobre la hoja de la prueba de escritorio.
+   Papel frío y grafito; verde plantilla (el plástico de la regla con las figuras) para el primer parcial,
+   tinta violeta para el segundo y azul petróleo para lo que va al final. El ámbar es el resaltador:
+   marca solo la línea y la figura que se están ejecutando. El rojo es solo para errores.
+   En oscuro, la plantilla sobre una mesa de luz.
+   Big Shoulders Stencil (letras caladas, como las de la plantilla) solo para títulos;
+   Atkinson Hyperlegible Next para leer; Martian Mono para el código. */
+:root {
+  --papel: #f3f5f2;
+  --papel-2: #e6ebe7;
+  --superficie: #ffffff;
+  --tinta: #262b33;
+  --tinta-suave: #59616d;
+  --cuadricula: #dfe5e1;
+  --linea: #c9d2cc;
+  --plantilla: #13806f;
+  --plantilla-tenue: #dcefe9;
+  --violeta: #5844c0;
+  --violeta-tenue: #e7e3f8;
+  --petroleo: #1d6a8c;
+  --petroleo-tenue: #ddedf4;
+  --resaltador: #f2b632;
+  --resaltador-tenue: #fcefc9;
+  --ok: #1f7a46;
+  --ok-tenue: #e0f2e7;
+  --error: #c4362a;
+  --error-tenue: #fbe5e2;
+  --eje: var(--plantilla);
+  --eje-tenue: var(--plantilla-tenue);
+  /* Código */
+  --cod-fondo: #fbfcfb;
+  --cod-clave: #5844c0;
+  --cod-cadena: #8a5a00;
+  --cod-numero: #13806f;
+  --cod-comentario: #7b848f;
+  --cod-funcion: #1d6a8c;
+
+  --f-titulo: 'Big Shoulders Stencil', 'Big Shoulders Stencil Display', Impact, sans-serif;
+  --f-ui: 'Atkinson Hyperlegible Next', 'Atkinson Hyperlegible', system-ui, sans-serif;
+  --f-texto: var(--f-ui);
+  --f-codigo: 'Martian Mono', ui-monospace, 'Cascadia Mono', monospace;
+
+  /* Escala modular 1.25 sobre 17 px */
+  --t--1: 0.875rem;
+  --t-0: 1.0625rem;
+  --t-1: 1.33rem;
+  --t-2: 1.66rem;
+  --t-3: 2.07rem;
+  --t-4: 2.6rem;
+  --t-5: clamp(3rem, 11vw, 6.2rem);
+
+  --e-1: 0.25rem;
+  --e-2: 0.5rem;
+  --e-3: 0.75rem;
+  --e-4: 1rem;
+  --e-5: 1.5rem;
+  --e-6: 2rem;
+  --e-7: 3rem;
+  --e-8: 4.5rem;
+
+  --r-chico: 4px;
+  --r-medio: 8px;
+  --medida: 68ch;
+  --gutter: 16px;
+  --barra: 56px;
+  --dock: 64px;
+  --lateral: 300px;
+  --paso-cuadricula: 24px;
+  color-scheme: light;
+}
+
+[data-parcial='2'] { --eje: var(--violeta); --eje-tenue: var(--violeta-tenue); }
+[data-parcial='3'] { --eje: var(--petroleo); --eje-tenue: var(--petroleo-tenue); }
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    --papel: #0f1c1a;
+    --papel-2: #152623;
+    --superficie: #17302b;
+    --tinta: #e9f1ed;
+    --tinta-suave: #a5b8b1;
+    --cuadricula: #1a2e2a;
+    --linea: #2c4a43;
+    --plantilla: #6fd9c1;
+    --plantilla-tenue: #173a33;
+    --violeta: #b4a6ff;
+    --violeta-tenue: #2a2548;
+    --petroleo: #82c9ea;
+    --petroleo-tenue: #16313f;
+    --resaltador: #f5c451;
+    --resaltador-tenue: #4a3b12;
+    --ok: #9be2ac;
+    --ok-tenue: #1b3d26;
+    --error: #ff8f80;
+    --error-tenue: #4a1f1b;
+    --cod-fondo: #122723;
+    --cod-clave: #c3b8ff;
+    --cod-cadena: #f3cf86;
+    --cod-numero: #7fe0c8;
+    --cod-comentario: #8aa39b;
+    --cod-funcion: #93d3f0;
+    color-scheme: dark;
+  }
+}
+:root[data-theme='dark'] {
+  --papel: #0f1c1a;
+  --papel-2: #152623;
+  --superficie: #17302b;
+  --tinta: #e9f1ed;
+  --tinta-suave: #a5b8b1;
+  --cuadricula: #1a2e2a;
+  --linea: #2c4a43;
+  --plantilla: #6fd9c1;
+  --plantilla-tenue: #173a33;
+  --violeta: #b4a6ff;
+  --violeta-tenue: #2a2548;
+  --petroleo: #82c9ea;
+  --petroleo-tenue: #16313f;
+  --resaltador: #f5c451;
+  --resaltador-tenue: #4a3b12;
+  --ok: #9be2ac;
+  --ok-tenue: #1b3d26;
+  --error: #ff8f80;
+  --error-tenue: #4a1f1b;
+  --cod-fondo: #122723;
+  --cod-clave: #c3b8ff;
+  --cod-cadena: #f3cf86;
+  --cod-numero: #7fe0c8;
+  --cod-comentario: #8aa39b;
+  --cod-funcion: #93d3f0;
+  color-scheme: dark;
+}
+
+@media (min-width: 768px) {
+  :root { --gutter: 32px; --t-0: 1.125rem; }
+}
